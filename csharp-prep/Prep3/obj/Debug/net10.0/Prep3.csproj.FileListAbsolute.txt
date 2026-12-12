@@ -1,0 +1,15 @@
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\bin\Debug\net10.0\Prep3.exe
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\bin\Debug\net10.0\Prep3.deps.json
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\bin\Debug\net10.0\Prep3.runtimeconfig.json
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\bin\Debug\net10.0\Prep3.dll
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\bin\Debug\net10.0\Prep3.pdb
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\Prep3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\Prep3.AssemblyInfoInputs.cache
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\Prep3.AssemblyInfo.cs
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\Prep3.csproj.CoreCompileInputs.cache
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\Prep3.sourcelink.json
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\Prep3.dll
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\refint\Prep3.dll
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\Prep3.pdb
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\Prep3.genruntimeconfig.cache
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\csharp-prep\Prep3\obj\Debug\net10.0\ref\Prep3.dll

@@ -1,0 +1,15 @@
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\bin\Debug\net10.0\Learning02.exe
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\bin\Debug\net10.0\Learning02.deps.json
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\bin\Debug\net10.0\Learning02.runtimeconfig.json
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\bin\Debug\net10.0\Learning02.dll
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\bin\Debug\net10.0\Learning02.pdb
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\Learning02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\Learning02.AssemblyInfoInputs.cache
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\Learning02.AssemblyInfo.cs
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\Learning02.csproj.CoreCompileInputs.cache
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\Learning02.sourcelink.json
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\Learning02.dll
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\refint\Learning02.dll
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\Learning02.pdb
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\Learning02.genruntimeconfig.cache
+C:\Users\domin\OneDrive\Documents\CSE210\cse210-hw\prepare\Learning02\obj\Debug\net10.0\ref\Learning02.dll
