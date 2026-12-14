@@ -1,26 +1,26 @@
+// Student: Dominic Emilio Clemence
+// Class: CSE210 Section A3
+// Assignment: Final - Foundation 4 - Exercise Tracking - Polymorphism
+
 using System;
 
 class Program
 {
-    static void Main(string[] args) // This is a method that serves as the entry point to create exercise activities and print each summary polymorphically
+    static void Main(string[] args)
     {
-<<<<<<< HEAD
-        List<Activity> fitnessLog = new List<Activity>(); // This is a behavior that creates a polymorphic list to store different Activity objects
+        List<Activity> fitnessLog = new List<Activity>();
 
-        Running runSession = new Running("13 Sep 2026", 30, 6.0); // This is a behavior that creates a Running, Cycling, and Swimming activity instance
-        Cycling cycleSession = new Cycling("14 Aug 2026", 30, 30.0);
-        Swimming swimSession = new Swimming("05 Feb 2026", 30, 40);
+        Running runSession = new Running("01 Apr 2026", 30, 6.0);
+        Cycling cycleSession = new Cycling("01 Jul 2026", 30, 30.0);
+        Swimming swimSession = new Swimming("01 Oct 2026", 30, 40);
 
-        fitnessLog.Add(runSession); // This is a behavior that adds all three activity objects to the fitnessLog list
+        fitnessLog.Add(runSession);
         fitnessLog.Add(cycleSession);
         fitnessLog.Add(swimSession);
 
-        foreach (Activity item in fitnessLog) // This is a behavior that loops through every Activity and prints its polymorphic summary
+        foreach (Activity item in fitnessLog)
         {
             Console.WriteLine(item.GetSummary());
         }
-=======
-        Console.WriteLine("Hello Foundation4 World!");
->>>>>>> 5acc926a694bc609696f683e347eb67abf6fde17
     }
 }
