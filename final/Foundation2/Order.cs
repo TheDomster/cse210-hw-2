@@ -1,21 +1,21 @@
 class Order
 {
-    private List<Product> _items = new List<Product>(); // This is an attribute that stores the list of products in the order
-    private Customer _customer; // This is an attribute that stores the Customer who placed the order
+    private List<Product> _items = new List<Product>();
+    private Customer _customer;
 
-    public Order(Customer customer) // This is a constructor that creates an order for a specific customer
+    public Order(Customer customer)
     {
-        _customer = customer; // This is a behavior that assigns the customer attribute
+        _customer = customer;
     }
 
-    public void AddItem(Product item) // This is a method that adds a product to the order
+    public void AddItem(Product item)
     {
-        _items.Add(item); // This is a behavior that appends the given Product to the _items list
+        _items.Add(item);
     }
 
-    public double GetShippingFee() // This is a method that determines the shipping cost based on the customer's country
+    public double GetShippingFee()
     {
-        if (_customer.IsInUSA()) // This is a behavior that returns $5 for USA addresses and $35 for international addresses
+        if (_customer.IsInUSA())
         {
             return 5;
         }
@@ -25,30 +25,30 @@ class Order
         }
     }
 
-    public double GetTotalPrice() // This is a method that calculates the total cost of the order including shipping
+    public double GetTotalPrice()
     {
-        double totalPrice = 0; // This is a behavior that initializes the running total
-        foreach (Product item in _items) // This is a behavior that loops through every product and adds its subtotal to totalPrice
+        double totalPrice = 0;
+        foreach (Product item in _items)
         {
             totalPrice += item.GetTotalPrice();
         }
-        totalPrice += GetShippingFee(); // This is a behavior that adds the shipping fee and returns the final order total
+        totalPrice += GetShippingFee();
         return totalPrice;
     }
 
-    public string CreatePackingLabel() // This is a method that builds the packing label listing all product names and IDs
+    public string CreatePackingLabel()
     {
-        string label = "Packing Label:"; // This is a behavior that starts the packing label text
-        foreach (Product item in _items) // This is a behavior that loops through each product and appends its title and ID to the label
+        string label = "Packing Label:";
+        foreach (Product item in _items)
         {
             label += $"\n{item.GetTitle()} (ID: {item.GetId()})";
         }
-        return label; // This is a behavior that returns the completed packing label
+        return label;
     }
 
-    public string CreateShippingLabel() // This is a method that builds the shipping label with the customer's name and full address
+    public string CreateShippingLabel()
     {
-        return $"Shipping Label:\n{_customer.GetCustomerName()}\n{_customer.GetCustomerAddress().GetFullAddress()}"; // This is a behavior that formats and returns the customer's name and full address
+        return $"Shipping Label:\n{_customer.GetCustomerName()}\n{_customer.GetCustomerAddress().GetFullAddress()}";
     }
 }
 

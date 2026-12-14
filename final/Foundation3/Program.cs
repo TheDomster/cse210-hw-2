@@ -6,9 +6,9 @@ using System;
 
 class Program
 {
-    static void Main(string[] args) // This is a method that serves as the entry point to create one event of each type and print all three marketing messages
+    static void Main(string[] args)
     {
-        Address newYorkLocation = new Address("123 Main Street", "New York", "NY", "USA"); // This is a behavior that creates the New York venue Address and Lecture event object
+        Address newYorkLocation = new Address("123 Main Street", "New York", "NY", "USA");
         Lecture twainLecture = new Lecture(
             "Steamboat Piloting and River Navigation",
             "An engaging lecture on steering riverboats, reading shifting currents, and life along the water.",
@@ -19,7 +19,7 @@ class Program
             120
         );
 
-        Address londonLocation = new Address("456 Oak Avenue", "London", "Greater London", "United Kingdom"); // This is a behavior that creates the London venue Address and Reception event object
+        Address londonLocation = new Address("456 Oak Avenue", "London", "Greater London", "United Kingdom");
         Reception christieReception = new Reception(
             "Agatha Christie Apothecary Guild Reception",
             "An evening reception honoring Agatha Christie's career as a hospital pharmacist and apothecary dispenser.",
@@ -29,7 +29,7 @@ class Program
             "rsvp@christieapothecary.org"
         );
 
-        Address mexicoCityLocation = new Address("789 Park Boulevard", "Mexico City", "CDMX", "Mexico"); // This is a behavior that creates the Mexico City venue Address and OutdoorGathering event object
+        Address mexicoCityLocation = new Address("789 Park Boulevard", "Mexico City", "CDMX", "Mexico");
         OutdoorGathering marquezGathering = new OutdoorGathering(
             "Gabriel Garcia Marquez Outdoor Press and Journalism Festival",
             "An open-air gathering celebrating Gabriel Garcia Marquez's years as a newspaper reporter and foreign correspondent.",
@@ -39,7 +39,7 @@ class Program
             "Mild and sunny, 70F with a gentle breeze"
         );
 
-        Console.WriteLine("--- Lecture ---"); // This is a behavior that displays the standard, full, and short marketing messages for the Lecture
+        Console.WriteLine("--- Lecture ---");
         Console.WriteLine("Standard Details:");
         Console.WriteLine(twainLecture.GetStandardMessage());
         Console.WriteLine();
@@ -50,7 +50,7 @@ class Program
         Console.WriteLine(twainLecture.GetShortMessage());
         Console.WriteLine();
 
-        Console.WriteLine("--- Reception ---"); // This is a behavior that displays the standard, full, and short marketing messages for the Reception
+        Console.WriteLine("--- Reception ---");
         Console.WriteLine("Standard Details:");
         Console.WriteLine(christieReception.GetStandardMessage());
         Console.WriteLine();
@@ -61,7 +61,7 @@ class Program
         Console.WriteLine(christieReception.GetShortMessage());
         Console.WriteLine();
 
-        Console.WriteLine("--- Outdoor Gathering ---"); // This is a behavior that displays the standard, full, and short marketing messages for the Outdoor Gathering
+        Console.WriteLine("--- Outdoor Gathering ---");
         Console.WriteLine("Standard Details:");
         Console.WriteLine(marquezGathering.GetStandardMessage());
         Console.WriteLine();

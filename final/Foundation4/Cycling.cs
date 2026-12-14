@@ -1,30 +1,30 @@
 public class Cycling : Activity
 {
-    private double _kph; // This is an attribute that stores the cycling speed in kilometers per hour
+    private double _kph;
 
-    public Cycling(string activityDate, int lengthMinutes, double kph) : base(activityDate, lengthMinutes) // This is a constructor that passes date and length to Activity and sets the cycling speed
+    public Cycling(string activityDate, int lengthMinutes, double kph) : base(activityDate, lengthMinutes)
     {
-        _kph = kph; // This is a behavior that assigns the kph speed attribute
+        _kph = kph;
     }
 
-    public override double GetDistance() // This is a method that calculates the cycling distance in kilometers
+    public override double GetDistance()
     {
-        return (_kph * GetLengthMinutes()) / 60; // This is a behavior that multiplies speed by duration in hours to compute distance
+        return (_kph * GetLengthMinutes()) / 60;
     }
 
-    public override double GetSpeed() // This is a method that returns the cycling speed in kilometers per hour
+    public override double GetSpeed()
     {
-        return _kph; // This is a behavior that retrieves and returns _kph
+        return _kph;
     }
 
-    public override double GetPace() // This is a method that calculates the cycling pace in minutes per kilometer
+    public override double GetPace()
     {
-        return 60 / _kph; // This is a behavior that divides 60 minutes by the kph speed to compute pace
+        return 60 / _kph;
     }
 
-    public override string GetName() // This is a method that returns the display name of this activity type
+    public override string GetName()
     {
-        return "Cycling"; // This is a behavior that returns the string "Cycling"
+        return "Cycling";
     }
 }
 

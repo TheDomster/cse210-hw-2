@@ -1,30 +1,30 @@
 public class Running : Activity
 {
-    private double _kilometers; // This is an attribute that stores the distance run in kilometers
+    private double _kilometers;
 
-    public Running(string activityDate, int lengthMinutes, double kilometers) : base(activityDate, lengthMinutes) // This is a constructor that passes date and length to Activity and sets the distance run
+    public Running(string activityDate, int lengthMinutes, double kilometers) : base(activityDate, lengthMinutes)
     {
-        _kilometers = kilometers; // This is a behavior that assigns the kilometers attribute
+        _kilometers = kilometers;
     }
 
-    public override double GetDistance() // This is a method that returns the running distance in kilometers
+    public override double GetDistance()
     {
-        return _kilometers; // This is a behavior that retrieves and returns _kilometers
+        return _kilometers;
     }
 
-    public override double GetSpeed() // This is a method that calculates the running speed in kilometers per hour
+    public override double GetSpeed()
     {
-        return (_kilometers / GetLengthMinutes()) * 60; // This is a behavior that divides distance by minutes and multiplies by 60 to compute kph
+        return (_kilometers / GetLengthMinutes()) * 60;
     }
 
-    public override double GetPace() // This is a method that calculates the running pace in minutes per kilometer
+    public override double GetPace()
     {
-        return GetLengthMinutes() / _kilometers; // This is a behavior that divides duration in minutes by kilometers run
+        return GetLengthMinutes() / _kilometers;
     }
 
-    public override string GetName() // This is a method that returns the display name of this activity type
+    public override string GetName()
     {
-        return "Running"; // This is a behavior that returns the string "Running"
+        return "Running";
     }
 }
 
